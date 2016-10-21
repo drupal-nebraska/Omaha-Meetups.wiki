@@ -4,7 +4,7 @@ Learning about what's new and upcoming with Drupal 8 with core conversations:
 * https://events.drupal.org/dublin2016/sessions/accepted/core-conversations
 * https://www.lullabot.com/podcasts/drupalizeme-podcast/a-frontend-javascript-framework-in-drupal-core
 
-Accesibility:
+Accessibility:
 * https://twitter.com/accessibots
 
 Workflow modules
