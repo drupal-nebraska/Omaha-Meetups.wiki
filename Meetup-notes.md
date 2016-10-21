@@ -1,0 +1,1 @@
+We use wiki pages to post the notes about the meetup.
